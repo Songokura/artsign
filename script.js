@@ -1,4 +1,4 @@
-/* ArtSign Studio - плиты, стена сайтов в герое, графики кейсов, i18n (RU в разметке, EN здесь, KK в assets/lang/kk.js) */
+/* ArtSign Studio - герой, кейсы вкладками, стена сайтов в работах, i18n (RU в разметке, EN здесь, KK в assets/lang/kk.js) */
 (function () {
   "use strict";
   const $ = (s, r) => (r || document).querySelector(s);
@@ -19,8 +19,8 @@
     "meta.title": "PPC advertising in Astana: Google Ads + a website as a gift",
     "meta.desc": "Google Ads setup, a selling website as a gift and one month of management for 180,000 KZT. Launch in 2-4 business days. Every lead is visible in the bot. Astana and all of Kazakhstan.",
     "nav.cases": "Cases", "nav.package": "What's included", "nav.works": "Work", "nav.calc": "Calculator", "nav.price": "Price", "nav.contact": "Contact", "nav.how": "How it works", "nav.faq": "FAQ",
-    "hero.kicker": "Google Ads · website · management", "hero.h1a": "Google Ads", "hero.h1b": "+ a website ", "hero.h1c": "as a gift",
-    "hero.lead": "We set up the ads, build a selling website and manage the campaign for a month. 180,000 KZT for everything, launch in 2-4 business days.",
+    "hero.kicker": "Google Ads · Astana and all of Kazakhstan", "hero.h1a": "Google Ads", "hero.h1b": "and ", "hero.h1c": "a free website",
+    "hero.lead": "We set up the ads, build a selling website and manage the campaign for a month. Launch in 2-4 business days, every lead is visible in Telegram.",
     "hero.btn1": "Estimate my lead cost", "hero.btn2": "Message on WhatsApp", "hero.ig": "Work and ad accounts on Instagram",
     "cs.legend": "clicks and leads by day", "cs.did": "What we did", "cs.res": "Result", "cs.fn": "From impression to lead", "cs.imp": "Impressions", "cs.clk": "Clicks", "cs.lead": "Leads", "cs.ofImp": "of impressions clicked", "cs.ofClk": "of clicks got in touch", "cs.spend": "Spend", "cs.per": "per lead", "cs.budget": "daily budget", "cs.src": "Numbers from the client's Google Ads account for the same period", "c1.res": "55 leads in the first two weeks, at $2.93 each.", "c3.res": "82 leads in the first month, at $6.72 each in a B2B niche.",
     "c1.kicker": "Case · concrete plant · tautas-beton.kz", "c1.unit": "leads from ads", "c1.f1": "per lead", "c1.f2": "of visitors call or write", "c1.f3": "daily budget",
@@ -34,7 +34,7 @@
     "c3.live": "The campaign is still running: 157 leads in the 30 days to 05.10.2026, at $3.40 each",
     "c3.cap": "A frame from the Google Ads account for the same period: 251 clicks, 61 conversions, $144.49 spent",
     "t.f1": "projects", "t.tools": "We work in Google tools", "t.ads": "campaigns, bids, conversions", "t.gsc": "indexing and site search", "h.photo": "Your client is already searching on Google", "ct.city": "Astana", "ct.cityS": "office in Astana, other cities and countries online", "t.f2": "new clients a month", "t.f3b": "Official contract", "t.f3": "with a registered entrepreneur, monthly renewal", "t.f4b": "Ads on your email", "t.f4": "the Google Ads account is always yours, hosting - yours or ours",
-    "m.kicker": "More cases", "m.h2": "Six more ad accounts and three design cases", "m.lead": "Cost per lead in client accounts from campaign launch to 07.10.2026. We show the screenshots at the meeting.", "m.co": "Tsentr Otsenki", "m.eco": "EcoPlast", "m.vo": "Vysshaya Otsenochnaya", "m.l1": "lead", "m.l2": "leads", "m.l5": "leads", "m.click": "per click, 343 clicks", "d1.num": "leads at $6.72 in the first month of ads",
+    "m.kicker": "More cases", "m.h2": "Six more ad accounts and three design cases", "m.lead": "Cost per lead in client accounts over 30 days. We show the screenshots at the meeting.", "m.co": "Tsentr Otsenki", "m.eco": "EcoPlast", "m.vo": "Vysshaya Otsenochnaya", "m.l1": "lead", "m.l2": "leads", "m.l5": "leads", "m.click": "per click, 343 clicks", "d1.num": "leads at $6.72 in the first month of ads",
     "d1.n": "pipeline valves, B2B", "d1.p": "A catalogue of 1,641 items, a plate for every category, a quote from your list in 15 minutes.",
     "d2.n": "facade works, Astana", "d2.p": "Ventilated facades, panels and lamellas: every service in its own block for ads.",
     "d3.n": "crane manufacturing", "d3.p": "Cranes from 0.5 to 200 t and steel structures: a catalogue and a quote request from the phone.",
@@ -56,7 +56,7 @@
     "b.kicker": "Lead bot", "b.h2": "You see every lead, not just clicks", "b.lead": "The bot sends every call, WhatsApp message and form to Telegram: when, from where and for which query. Once a week, a summary.", "b.badge": "included",
     "b.m1t": "New lead", "b.m1a": "Channel: WhatsApp", "b.m1b": "Source: Google Ads, query \"engine repair astana\"", "b.m1c": "Site block: diagnostics", "b.m1d": "Device: phone",
     "b.m2t": "Weekly summary", "b.m2w": "Mon-Sun", "b.m2a": "leads", "b.m2c": "calls", "b.m2d": "form requests", "b.note": "Example. Your numbers will be your own.",
-    "w.kicker": "Work", "w.h2": "Websites built in the last few weeks", "w.lead": "All links are live. Your website will be of the same level.", "w.open": "Open the site", "w.b8": "Business Valuation", "w.b4": "Fridge Repair",
+    "w.kicker": "Work", "w.h2": "Our clients' websites", "w.lead": "All links are live. Your website will be of the same level.", "w.open": "Open the site", "w.b8": "Business Valuation", "w.b4": "Fridge Repair",
     "w.f0": "All", "w.f1": "Services", "w.f2": "B2B and manufacturing", "w.f3": "Trade", "w.f4": "Legal and finance", "w.f5": "HoReCa",
     "w.n1": "seafood restaurant, Aktau", "w.n2": "stainless steel products", "w.n3": "turnkey gates and canopies", "w.n4": "home appliance repair, Almaty", "w.n5": "catering and events", "w.n6": "car paint and body repair", "w.n7": "business law firm", "w.n8": "property and business valuation", "w.n9": "podiatrist, Aktobe", "w.n10": "paintball and shooting, Almaty", "w.n11": "air conditioner installation", "w.n12": "washing machine repair",
     "w.ig": "More work on Instagram", "r.kicker": "Reviews", "r.h2": "What clients say",
@@ -85,13 +85,26 @@
   } };
   const RU_PH = { "ct.nichePh": "например, стоматология, Алматы…", "wa.l1": "Здравствуйте! Хочу расчёт по пакету Google Ads + сайт.", "wa.l2": "Телефон:", "wa.l3": "Ниша и город:", "wa.l4": "Бюджет:", "wa.l5": "/день" };
   Object.assign(I18N.en, {
-    "nav.blog": "Articles", "w.site": "Websites built for ads", "ft.site": "Website development", "ft.blog": "Articles",
+    "nav.blog": "Articles", "w.site": "Websites built for ads", "ft.site": "Websites", "ft.blog": "Articles",
     "blog.kicker": "Articles", "blog.h2": "Ads and websites, backed by numbers", "blog.lead": "Cost per click and per lead from our clients' ad accounts, what kills conversion and how to build a page for ads.",
     "blog.all": "All articles", "blog.read": "Read", "blog.ru": "in Russian",
-    "blog.g1": "Google Ads", "blog.g2": "Websites", "blog.g3": "Budget", "blog.m1": "8 min read", "blog.m2": "6 min read", "blog.m3": "7 min read",
+    "blog.g1": "Google Ads in practice", "blog.g2": "Websites and conversion", "blog.g3": "Niches in numbers", "blog.m1": "8 min read", "blog.m2": "6 min read", "blog.m3": "7 min read",
     "blog.t1": "Google Ads for business: why you get clicks but no leads", "blog.d1": "A step-by-step search campaign launch and 7 reasons clicks don't turn into calls.",
     "blog.t2": "Landing pages: what they are and why Google Ads works better with them", "blog.d2": "How a landing page differs from a business card site, what blocks it needs and why leads get cheaper.",
     "blog.t3": "How much Google Ads costs in Kazakhstan in 2026", "blog.d3": "Cost per click and per lead across 42 accounts, bids by niche and a starting budget.",
+  });
+  Object.assign(I18N.en, {
+    "nav.svc": "Other services", "nav.about": "About",
+    "hero.n1": "leads in 2 weeks, concrete plant", "hero.n2": "per lead", "hero.n3": "daily ad budget", "hero.ok": "Turnkey launch",
+    "hero.o1": "Google Ads setup", "hero.o2": "A selling website as a gift", "hero.o3": "First month of management", "hero.o4": "Lead bot in Telegram",
+    "hero.on": "Then 100,000 KZT a month. The $5-10 daily budget is paid to Google directly.", "hero.x": "Need something else?", "hero.xs": "CRM, bots, SEO and SMM",
+    "cs.h2": "Cases with numbers from ad accounts", "cs.all": "All cases", "cs.more": "Case details",
+    "c1.tab": "Concrete", "c2.tab": "Rolled steel", "c3.tab": "Valves", "c1.per": "in the first 2 weeks", "c2.per": "in the first 3 weeks", "c3.per": "in the first month",
+    "m.s1": "cars with a driver", "m.s2": "plumbing and heating", "m.s3": "paints and coatings", "m.s4": "car body repair", "m.s5": "EAEU certification", "m.s6": "stainless steel products",
+    "pr.other": "Need a CRM, a bot or SEO? See other services",
+    "blog.dt1": "6 October 2026", "blog.dt2": "2 October 2026", "blog.dt3": "29 September 2026",
+    "ct.pd": "By sending the request you agree to the processing of your data.", "ct.br": "Not looking for ads?", "ct.brs": "A short brief of 4 questions: CRM, bot, SEO or SMM",
+    "ft.ads": "Google Ads", "ft.crm": "CRM and bots", "ft.seo": "SEO and SMM", "ft.pol": "Privacy policy"
   });
   Object.assign(I18N.en, { "wa.l1": "Hello! I want an estimate for the Google Ads + website package.", "wa.l2": "Phone:", "wa.l3": "Niche and city:", "wa.l4": "Budget:", "wa.l5": "/day" });
   const META = { ru: ["Контекстная реклама в Астане: Google Ads + сайт в подарок", "Настройка Google Ads, продающий сайт в подарок и месяц ведения за 180 000 тг. Запуск за 2-4 рабочих дня. Каждое обращение видно в боте. Астана и весь Казахстан."] };
@@ -147,7 +160,9 @@
 
   function scrollToId(id, instant) {
     const t = document.getElementById(id); if (!t) return false;
-    const y = t.getBoundingClientRect().top + scrollY - (t.classList.contains("pw") ? 0 : hdrH());
+    if (id === "home") { window.scrollTo({ top: 0, behavior: instant || REDUCED ? "auto" : "smooth" }); return true; }
+    if (t.classList.contains("cpanel")) return scrollToId("cases", instant);
+    const y = t.getBoundingClientRect().top + scrollY - (t.classList.contains("pw-hero") ? 0 : hdrH());
     window.scrollTo({ top: Math.max(0, y), behavior: instant || REDUCED ? "auto" : "smooth" });
     return true;
   }
@@ -161,9 +176,9 @@
   });
   window.addEventListener("popstate", () => { if (location.hash) scrollToId(location.hash.slice(1)); });
 
-  /* ---------------- герой: стена сайтов ---------------- */
+  /* ---------------- работы: стена сайтов ---------------- */
   // каждый сайт на стене один раз: 13 из портфолио + 18 других наших проектов (кадры в assets/works/wall)
-  // стена героя: прежние работы и проекты, которых нет ниже по странице (свежие сайты - в ленте работ)
+  // прежние работы и проекты, которых нет ниже по странице (свежие сайты - в ленте работ)
   const WALL = ["works/mypatent", "works/wall/bestshine", "works/pslgroup", "works/wall/nisada", "works/zhantore", "works/wall/trioclinic", "works/ahpartners", "works/wall/bigpower", "works/sunsara", "works/wall/strongsteel", "works/kelebek", "works/wall/aig", "works/legalresource", "works/wall/tautasbeton", "works/hotelcomfort", "works/wall/remontkz", "works/provar", "works/wall/electroservice", "works/asphalttau", "works/wall/aeckazakhstan", "works/carservice"];
   const WALL_M = ["works/m/mypatent", "works/wall/bestshine-m", "works/m/pslgroup", "works/wall/strongsteel-m", "works/m/zhantore", "works/wall/tautasbeton-m", "works/m/ahpartners", "works/wall/trioclinic-m", "works/m/sunsara", "works/wall/bigpower-m", "works/m/kelebek", "works/wall/nisada-m", "works/m/legalresource", "works/wall/aig-m", "works/m/hotelcomfort", "works/wall/remontkz-m", "works/m/provar", "works/wall/electroservice-m", "works/m/asphalttau", "works/wall/aeckazakhstan-m"];
   function buildWall() {
@@ -178,11 +193,11 @@
       if (desk[i]) tiles.push(desk[i]);
       if (i % 2 === 1 && mob[(i - 1) / 2]) tiles.push(mob[(i - 1) / 2]);
     }
-    const cols = [[], [], []];
-    tiles.forEach((t, i) => cols[i % 3].push(t));
+    const cols = Array.from({ length: lite ? 3 : 5 }, () => []);
+    tiles.forEach((t, i) => cols[i % cols.length].push(t));
     wall.innerHTML = cols.map((col) => {
       const one = (lazy) => col.map(([k, src], i) => {
-        const at = lazy || i > (lite ? 1 : 2) ? 'loading="lazy"' : (i === 0 ? 'fetchpriority="high"' : "");
+        const at = 'loading="lazy"';
         return k === "d"
           ? `<div class="wtile d"><img src="${src}" width="880" height="550" alt="" ${at} decoding="async"></div>`
           : `<div class="wtile m"><img src="${src}" width="360" height="720" alt="" ${at} decoding="async"></div>`;
@@ -238,22 +253,29 @@
     const grid = [0.25, 0.5, 0.75].map((g) => `<line x1="0" x2="${W}" y1="${(H * g).toFixed(0)}" y2="${(H * g).toFixed(0)}"/>`).join("");
     box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><g class="grid">${grid}</g><path class="area" d="${A.d} L${W} ${H} L0 ${H} Z"/><path class="ln2" d="${B.d}"/><path class="ln" d="${A.d}"/></svg><i class="ch-dot" style="top:${(A.last[1] / H * 100).toFixed(2)}%"></i>`;
   });
-  // график занимает место под текстом кейса и не заходит на него
-  function fitCharts() {
-    $$(".case").forEach((pl) => {
-      const box = $(".chart", pl); if (!box) return;
-      const r = pl.getBoundingClientRect(), k = r.height / pl.clientHeight || 1;
-      let low = 0;
-      $$(".case-txt > *, .proof", pl).forEach((el) => { if (el.offsetParent) low = Math.max(low, (el.getBoundingClientRect().bottom - r.top) / k); });
-      const h = pl.clientHeight, minH = Math.min(150, h * .2);
-      const t = Math.min(Math.max(low + 28, h * .5), h - minH);
-      pl.style.setProperty("--ch-top", Math.round(t) + "px");
+  /* ---------------- кейсы: вкладки ---------------- */
+  const tabs = $$('.ctabs [role="tab"]');
+  function pickCase(i, focus) {
+    tabs.forEach((t, k) => {
+      const on = k === i, panel = document.getElementById(t.getAttribute("aria-controls"));
+      t.setAttribute("aria-selected", on ? "true" : "false"); t.tabIndex = on ? 0 : -1;
+      panel.hidden = !on;
     });
+    if (focus) tabs[i].focus();
   }
+  tabs.forEach((t, i) => {
+    t.addEventListener("click", () => pickCase(i));
+    t.addEventListener("keydown", (e) => {
+      const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+      if (d) { e.preventDefault(); pickCase((i + d + tabs.length) % tabs.length, true); }
+    });
+  });
+  // прежние ссылки вида /#case-armgarant открывают свою вкладку
+  function caseFromHash() { const i = tabs.findIndex((t) => "#" + t.getAttribute("aria-controls") === location.hash); if (i >= 0) pickCase(i); return i >= 0; }
+  caseFromHash(); addEventListener("hashchange", () => { if (caseFromHash()) requestAnimationFrame(() => scrollToId("cases", true)); });
 
-  /* ---------------- механика плит ---------------- */
-  const pws = $$(".pw");
-  const hero = $(".hero");
+  /* ---------------- герой и прокрутка ---------------- */
+  const hero = $(".hero"), heroBox = $(".pw-hero"), casesEl = $("#cases"), band = $(".wall-band");
   const hasHash = !!location.hash && !!document.getElementById(location.hash.slice(1));
   let intro = 0, introDone = false;
   const skipIntro = still() || hasHash || scrollY > 80;
@@ -324,37 +346,22 @@
   function update() {
     ticking = false;
     const H = innerHeight;
-    const enters = pws.map((pw) => { const r = pw.getBoundingClientRect(); return { r, enter: clamp(1 - r.top / H) }; });
-    pws.forEach((pw, i) => {
-      if (MQ_FLAT.matches) {
-        pw.style.setProperty("--enter", "1"); pw.style.setProperty("--stay", "0"); pw.style.setProperty("--exit", "0"); pw.style.setProperty("--open", "1");
-        pw.classList.remove("gone");
-        const txt = $(".txt", pw); if (txt) txt.classList.add("on");
-        const num = $(".num", pw); if (num) countUp(num);
-        return;
-      }
-      const { r, enter } = enters[i];
-      const hold = pw.classList.contains("stack") ? H : 0;
-      const span = r.height - hold - H;
-      const stay = span > 1 ? clamp(-r.top / span) : 0;
-      const exit = i + 1 < pws.length ? enters[i + 1].enter : 0;
-      const open = easeOut(clamp((enter - .3) / .7));
-      pw.style.setProperty("--enter", enter.toFixed(4));
-      pw.style.setProperty("--stay", stay.toFixed(4));
-      pw.style.setProperty("--exit", exit.toFixed(4));
-      pw.style.setProperty("--open", open.toFixed(4));
-      pw.classList.toggle("gone", exit >= 1);
-      const txt = $(".txt", pw); if (txt && enter > .1) txt.classList.add("on");
-      if (open > .3) { const num = $(".num", pw); if (num) countUp(num); }
-    });
+    // кейсы наезжают на герой: высокий герой прилипает нижним краем, чтобы его низ успели прочитать
+    if (!still()) {
+      heroBox.style.top = Math.min(0, H - heroBox.offsetHeight) + "px";
+      const exit = clamp(1 - casesEl.getBoundingClientRect().top / H);
+      hero.style.setProperty("--exit", exit.toFixed(4));
+      heroBox.classList.toggle("gone", exit >= 1);
+      if (band) { const r = band.getBoundingClientRect(); if (r.top < H && r.bottom > 0) band.style.setProperty("--stay", clamp((H - r.top) / (H + r.height)).toFixed(4)); }
+    } else heroBox.classList.remove("gone");
     // липкая панель: после 55% первого экрана, прячется на контактах
     const ct = contact.getBoundingClientRect();
     sticky.classList.toggle("is-on", scrollY > H * .55 && ct.top > H * .6);
     hdr.classList.toggle("is-scrolled", scrollY > 8);
-    // шапка светлеет над светлыми секциями; над героем остаётся синей (решение владельца)
+    // шапка светлеет над светлыми секциями
     if (!document.body.classList.contains("menu-open")) {
       const under = document.elementFromPoint(innerWidth / 2, hdrH() + 2);
-      hdr.classList.toggle("on-lt", !!(under && under.closest(".lt") && !under.closest(".dk, .hero")));
+      hdr.classList.toggle("on-lt", !!(under && under.closest(".lt") && !under.closest(".dk")));
     }
     // путь клика: голова следа и узлы
     if (scene) {
@@ -547,14 +554,16 @@
     const over = () => $$(":scope > span", h1).some((s) => s.scrollWidth > h1.clientWidth + 1);
     while (over() && guard++ < 14) { size *= .95; h1.style.fontSize = size.toFixed(1) + "px"; }
   }
-  document.fonts && document.fonts.ready.then(() => { fitText(); fitCharts(); });
+  document.fonts && document.fonts.ready.then(() => { fitText(); });
   const _applyLang = applyLang;
-  applyLang = function (l) { _applyLang(l); fitText(); fitCharts(); requestAnimationFrame(sceneDirty); };
+  applyLang = function (l) { _applyLang(l); fitText(); requestAnimationFrame(sceneDirty); };
+
+  $$(".yr").forEach((el) => { el.textContent = Math.max(2026, new Date().getFullYear()); });
 
   /* ---------------- старт ---------------- */
-  function layout() { fitText(); fitCharts(); setupMarq(); update(); }
-  addEventListener("resize", () => { fitText(); fitCharts(); setupMarq(); sceneDirty(); });
-  addEventListener("load", () => { setupMarq(); fitText(); fitCharts(); sceneDirty(); });
+  function layout() { fitText(); setupMarq(); update(); }
+  addEventListener("resize", () => { fitText(); setupMarq(); sceneDirty(); });
+  addEventListener("load", () => { setupMarq(); fitText(); sceneDirty(); });
   document.fonts && document.fonts.ready.then(sceneDirty);
   layout();
   initLang();

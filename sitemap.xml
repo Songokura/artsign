@@ -2,8 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://artsign.kz/</loc>
-    <lastmod>2026-10-06</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-29</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://artsign.kz/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://artsign.kz/?lang=en"/>
@@ -11,32 +10,92 @@
   </url>
   <url>
     <loc>https://artsign.kz/sozdanie-saitov/</loc>
-    <lastmod>2026-10-06</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://artsign.kz/stati/</loc>
-    <lastmod>2026-10-06</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://artsign.kz/kejsy/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://artsign.kz/uslugi/</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://artsign.kz/o-studii/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://artsign.kz/stati/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://artsign.kz/kejsy/tautas-beton/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://artsign.kz/kejsy/nur-trans/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://artsign.kz/kejsy/astana-masters/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://artsign.kz/kejsy/boyau-house/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://artsign.kz/kejsy/nazaraudar/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://artsign.kz/kejsy/strong-steel/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://artsign.kz/kejsy/bj-consulting/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://artsign.kz/kejsy/armgarant/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://artsign.kz/kejsy/wxt-trade/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://artsign.kz/stati/google-reklama-dlya-biznesa/</loc>
     <lastmod>2026-10-06</lastmod>
-    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://artsign.kz/stati/lending-pod-reklamu/</loc>
     <lastmod>2026-10-02</lastmod>
-    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://artsign.kz/stati/skolko-stoit-reklama-v-google/</loc>
     <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://artsign.kz/politika/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.2</priority>
   </url>
 </urlset>

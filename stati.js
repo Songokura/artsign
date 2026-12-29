@@ -116,6 +116,59 @@
     }, 4800);
   }
 
+  $$(".yr").forEach((el) => { el.textContent = Math.max(2026, new Date().getFullYear()); });
+
+  /* фильтры списков: статьи порциями, кейсы целиком */
+  function list(boxSel, filtSel, moreSel) {
+    const box = $(boxSel), filt = $(filtSel), more = moreSel && $(moreSel); if (!box || !filt) return;
+    const items = $$("[data-tag]", box), step = +box.dataset.step || 1e3; let f = "all", n = step;
+    const draw = () => {
+      const fit = items.filter((el) => f === "all" || el.dataset.tag === f);
+      items.forEach((el) => { el.hidden = true; }); fit.slice(0, n).forEach((el) => { el.hidden = false; el.classList.add("in"); });
+      if (more) more.hidden = fit.length <= n;
+    };
+    const bs = $$("button", filt);
+    bs.forEach((b) => b.addEventListener("click", () => {
+      f = b.dataset.f; n = step;
+      bs.forEach((x) => { x.classList.toggle("is-active", x === b); x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); draw();
+    }));
+    if (more) more.addEventListener("click", () => { n += step; draw(); });
+    bs.forEach((x) => x.setAttribute("aria-pressed", x.classList.contains("is-active") ? "true" : "false"));
+    if (more) more.hidden = items.length <= n;
+    if (more) items.slice(n).forEach((el) => { el.hidden = true; });
+  }
+  list("#posts", "#postFilt", "#postMore");
+  list("#kejsy", "#kejsyFilt");
+
+  /* бриф: четыре вопроса и телефон */
+  const brief = $("#briefForm");
+  if (brief) {
+    const st = $$(".bq", brief), back = $("#bBack"), next = $("#bNext"), send = $("#bSend"), bar = $(".bbar i", brief), err = $("#bErr"); let k = 0;
+    const show = (i) => {
+      k = i; st.forEach((s, x) => { s.hidden = x !== i; });
+      back.hidden = i === 0; next.hidden = i === st.length - 1; send.hidden = i !== st.length - 1;
+      bar.style.width = ((i + 1) / st.length * 100) + "%"; err.hidden = true;
+    };
+    const val = (n) => { const c = $('[name="' + n + '"]:checked', brief); return c ? c.value : ""; };
+    const ok = () => { const r = $("input[type=radio]", st[k]), t = $("input[type=text]", st[k]); return r ? !!val(r.name) : (t ? t.value.trim().length > 1 : true); };
+    const go = () => { if (!ok()) { err.textContent = "Ответьте на вопрос, чтобы продолжить."; err.hidden = false; return; } show(k + 1); const f = $("input", st[k]); if (f && f.type !== "radio") f.focus(); };
+    next.addEventListener("click", go);
+    back.addEventListener("click", () => show(k - 1));
+    brief.addEventListener("keydown", (e) => { if (e.key === "Enter" && k < st.length - 1 && e.target.tagName === "INPUT") { e.preventDefault(); go(); } });
+    // ссылка «Обсудить» у услуги сразу отмечает её в первом вопросе
+    $$("[data-need]").forEach((a) => a.addEventListener("click", () => { const r = $$('[name="usluga"]', brief).find((x) => x.value === a.dataset.need); if (r) { r.checked = true; show(0); } }));
+    brief.addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (brief.website.value) return;
+      if (brief.phone.value.replace(/\D/g, "").length < 10) { err.textContent = "Проверьте телефон: нужно не меньше 10 цифр."; err.hidden = false; brief.phone.focus(); return; }
+      err.hidden = true;
+      const lines = ["Здравствуйте! Бриф с сайта ArtSign.", "Нужно: " + val("usluga"), "Ниша и город: " + brief.niche_city.value.trim(), "Срок: " + val("srok"), "Бюджет: " + val("budget"), "Телефон: " + brief.phone.value.trim()];
+      window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
+      $("#bThanks").hidden = false;
+    });
+    show(0);
+  }
+
   /* форма заявки: WhatsApp открывается сразу после отправки (склейка с LeadBot) */
   const form = $("#leadForm");
   if (form) form.addEventListener("submit", (e) => {
