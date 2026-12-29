@@ -166,10 +166,10 @@
 
   function scrollToId(id, instant) {
     const t = document.getElementById(id); if (!t) return false;
-    if (id === "home") { window.scrollTo({ top: 0, behavior: instant || REDUCED ? "auto" : "smooth" }); return true; }
+    if (id === "home") { window.scrollTo({ top: 0, behavior: instant || REDUCED ? "instant" : "smooth" }); return true; }
     if (t.classList.contains("cpanel")) return scrollToId("cases", instant);
     const y = t.getBoundingClientRect().top + scrollY - (t.classList.contains("pw-hero") ? 0 : hdrH());
-    window.scrollTo({ top: Math.max(0, y), behavior: instant || REDUCED ? "auto" : "smooth" });
+    window.scrollTo({ top: Math.max(0, y), behavior: instant || REDUCED ? "instant" : "smooth" });
     return true;
   }
   document.addEventListener("click", (e) => {
