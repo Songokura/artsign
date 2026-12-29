@@ -1,6 +1,13 @@
 /* ArtSign Studio - герой, кейсы вкладками, стена сайтов в работах, i18n (RU в разметке, EN здесь, KK в assets/lang/kk.js) */
 (function () {
   "use strict";
+  const ASSET_V = ((document.currentScript && document.currentScript.src.match(/[?&]v=([^&]+)/)) || [])[1] || "";
+  // запуск сразу после первого кадра: до него скрипт задерживает появление текста на телефоне
+  let booted = false;
+  const start = () => { if (!booted) { booted = true; boot(); } };
+  requestAnimationFrame(() => setTimeout(start, 0));
+  setTimeout(start, 400); // вкладка открыта в фоне: кадров нет
+  function boot() {
   const $ = (s, r) => (r || document).querySelector(s);
   const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
   const clamp = (v, a, b) => Math.min(b === undefined ? 1 : b, Math.max(a === undefined ? 0 : a, v));
@@ -11,7 +18,6 @@
   const still = () => REDUCED || MQ_FLAT.matches;
   const setFlat = () => document.documentElement.classList.toggle("flat", MQ_FLAT.matches);
   setFlat(); MQ_FLAT.addEventListener && MQ_FLAT.addEventListener("change", setFlat);
-  const ASSET_V = ((document.currentScript && document.currentScript.src.match(/[?&]v=([^&]+)/)) || [])[1] || "";
   const WA = "77018068866";
 
   /* ---------------- i18n ---------------- */
@@ -570,4 +576,5 @@
   if (hasHash) { scrollToId(location.hash.slice(1), true); setTimeout(() => { scrollToId(location.hash.slice(1), true); update(); }, 300); }
   runIntro();
   update();
+  }
 })();
