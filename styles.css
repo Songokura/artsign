@@ -1344,3 +1344,6 @@ html[lang="kk"] .hero .h1 { font-size: clamp(40px, 5vw, 76px); }
 .hdr.is-scrolled { background: rgba(13, 17, 25, .96); }
 .hdr.on-lt, .hdr.on-lt.is-scrolled { background: rgba(255, 255, 255, .97); }
 body.menu-open .hdr, body.menu-open .hdr.on-lt { background: var(--bg); }
+/* текст героя виден с первой отрисовки, скрипт добавляет только движение */
+.hero-txt > *, .hero-side { opacity: 1; }
+@media (max-width: 760px) { .hero-txt > * { transform: none; } }
